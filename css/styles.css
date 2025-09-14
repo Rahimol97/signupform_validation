@@ -1,0 +1,61 @@
+/* Left side gradient */
+.bg-gradient-left {
+  background: linear-gradient(
+    135deg,
+    rgb(0, 27, 183),   /* deep blue */
+    rgb(0, 70, 255),   /* bright blue */
+    rgb(255, 128, 64)  /* orange accent */
+  );
+  background-size: 300% 300%;
+  animation: gradientShift 12s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Card */
+.card {
+  border-radius: 1.5rem;
+  background: #ffffffee;
+  backdrop-filter: blur(10px);
+}
+
+/* Gradient Button */
+.btn-gradient {
+  background: linear-gradient(135deg, rgb(255, 128, 64), rgb(0, 70, 255));
+  border: none;
+  transition: 0.3s ease;
+}
+.btn-gradient:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+/* Mobile & Tablet View */
+@media (max-width: 991px) {
+  .row.min-vh-100 {
+    flex-direction: column;
+  }
+
+  .bg-gradient-left {
+    min-height: 40vh;
+    text-align: center;
+  }
+
+  .bg-gradient-left img {
+    max-width: 280px;
+  }
+
+  .card {
+    margin-top: -2rem; /* overlap effect */
+  }
+}
+/* password checklist colors */
+#pw-list li.text-danger { color: #e74c3c; }   /* not met */
+#pw-list li.met { color: #2ecc71; }           /* met */
+
+/*  green/red bullets more visible */
+#pw-list li::marker { font-size: 1.05em; }
